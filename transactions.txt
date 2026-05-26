@@ -1,0 +1,4 @@
+Sold 2 Cars
+Purchased 1 Cars
+Sold 10 Tablet
+Purchased 12 Tablet
